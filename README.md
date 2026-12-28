@@ -29,7 +29,7 @@ Story outfits are left alone.
 ## Install
 
 1. Close the game and **back up your save**: this app changes it.
-2. Copy the `scripts` folder into your VISE folder (the folder with `vise_core.dll` in it).
+2. Download the zip from this page's **Releases** and copy its `scripts` folder into your VISE folder (the folder with `vise_core.dll` in it).
 
 To remove it, use **Reset** on the rows you changed, then delete `scripts\outfit_slots.luau` and
 `scripts\phone_kit\apps\outfit-slots`. Rows you don't reset keep your outfit.
