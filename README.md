@@ -23,7 +23,7 @@ Story outfits are left alone.
 | What | Version |
 |---|---|
 | Leonida, Xbox Series version, running on PC through a runtime | **1.0.2.1** |
-| [VISE](https://github.com/letilav0/VISE) | played on **0.9.10** and **1.0.0** |
+| [VISE](https://github.com/letilav0/VISE) | played on **0.9.10** and **1.0.0**. **1.2.0** loads it without errors |
 | [phone-kit](https://github.com/dazacode/phone-kit) | **0.3.0**. It takes at most 8 apps |
 
 ## Install
