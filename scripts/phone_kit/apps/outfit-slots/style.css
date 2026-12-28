@@ -1,0 +1,11 @@
+.os-list { display: flex; flex-direction: column; gap: 6px; }
+.os-pair { display: flex; gap: 6px; }
+.os-row { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 48px; padding: 9px 12px;
+  text-align: left; font-size: 15px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; }
+.os-pair > .os-row:last-child { width: auto; flex: none; font-size: 13px; }
+.os-row.pk-focus { outline: 2px solid var(--ring, #fff); outline-offset: 0; background: var(--accent); }
+.os-row.os-armed { background: var(--primary); color: var(--primary-foreground); border-color: transparent; }
+.os-name { flex: 1; min-width: 0; font-weight: 500; }
+.os-value { color: var(--muted-foreground); font-size: 13px; text-align: right; }
+.os-armed .os-value { color: inherit; }
+.os-note { font-size: 13px; color: var(--muted-foreground); margin: 0 0 10px; }
