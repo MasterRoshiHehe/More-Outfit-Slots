@@ -50,6 +50,15 @@ slot with the same game functions the game uses.
 `test/run.sh` (needs [luau](https://github.com/luau-lang/luau/releases)) and `node test/app.test.js` (needs `jsdom`). Both run without the
 game.
 
+## Settings for mods by others
+
+The version is the one it is played with. Others may work too. Close the game before you change an `.ini`.
+
+| Mod | What happens | Settings |
+|---|---|---|
+| [phone-kit](https://github.com/dazacode/phone-kit) (0.3.0) | It puts the app on the phone. | At most 8 apps fit. Remove one if this one does not show |
+| [Leonida Outfitters](https://github.com/SirReborn/leonida-outfitters) (2.3.3, version Immersive) | You can save its clothes in a row too. | In `WardrobeStudio.ini`: `keep_saved=1`, so that the game does not empty an outfit with a piece you don't own |
+
 ## Works together with
 
 - **[Immersive Showers](https://github.com/MasterRoshiHehe/Immersive-Showers)**: If the Bathrobe outfit is left empty after a shower, Reset in More Outfit Slots can bring it back. Optional.
